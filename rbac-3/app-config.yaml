@@ -220,6 +220,15 @@ kubernetes:
 permission:
   # setting this to `false` will disable permissions
   enabled: true
+  rbac:
+    pluginsWithPermission:
+      - catalog
+      - permission
+      - scaffolder
+    admin:
+      superUsers:
+        - name: user:development/guest
+        - name: user:default/guest
 
 # see https://backstage.io/docs/ai/mcp-actions for more details
 mcpActions:
